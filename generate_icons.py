@@ -143,6 +143,7 @@ GLYPH_MAP = {
     "202": "moon-star",
     "203": "cooking-pot",
     "204": "snowflake",
+    "205": "car",
 }
 PORTFOLIO_GLYPH = "shapes"
 

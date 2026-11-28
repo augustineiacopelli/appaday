@@ -1630,5 +1630,13 @@
   "slug": "appaday-204-snow-globe",
   "glyph": "snowflake",
   "color": "#5B4BC4"
+ },
+ {
+  "num": "205",
+  "cat": "P",
+  "name": "Calm Wife",
+  "slug": "appaday-205-calm-wife",
+  "glyph": "car",
+  "color": "#C8401A"
  }
 ]
