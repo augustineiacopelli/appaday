@@ -1638,5 +1638,13 @@
   "slug": "appaday-205-calm-wife",
   "glyph": "car",
   "color": "#C8401A"
+ },
+ {
+  "num": "206",
+  "cat": "U",
+  "name": "Light Plan",
+  "slug": "appaday-206-light-plan",
+  "glyph": "lightbulb",
+  "color": "#289664"
  }
 ]
