@@ -1646,5 +1646,13 @@
   "slug": "appaday-206-light-plan",
   "glyph": "lightbulb",
   "color": "#289664"
+ },
+ {
+  "num": "207",
+  "cat": "H",
+  "name": "Dew Point Pace",
+  "slug": "appaday-207-dew-point-pace-adjuster",
+  "glyph": "droplets",
+  "color": "#D14D72"
  }
 ]

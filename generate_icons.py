@@ -145,6 +145,7 @@ GLYPH_MAP = {
     "204": "snowflake",
     "205": "car",
     "206": "lightbulb",
+    "207": "droplets",
 }
 PORTFOLIO_GLYPH = "shapes"
 
