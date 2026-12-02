@@ -1,0 +1,36 @@
+{
+ "name": "BJCP Style Finder",
+ "short_name": "Style Finder",
+ "id": "https://augustineiacopelli.github.io/appaday-209-bjcp-style-finder/",
+ "start_url": "https://augustineiacopelli.github.io/appaday-209-bjcp-style-finder/",
+ "scope": "https://augustineiacopelli.github.io/appaday-209-bjcp-style-finder/",
+ "display": "standalone",
+ "background_color": "#0F0E0C",
+ "theme_color": "#289664",
+ "icons": [
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/209.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/209.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/209.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/209.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

@@ -1662,5 +1662,13 @@
   "slug": "appaday-208-pull-point",
   "glyph": "coffee",
   "color": "#C8401A"
+ },
+ {
+  "num": "209",
+  "cat": "U",
+  "name": "BJCP Style Finder",
+  "slug": "appaday-209-bjcp-style-finder",
+  "glyph": "search-check",
+  "color": "#289664"
  }
 ]
