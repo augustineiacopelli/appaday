@@ -1670,5 +1670,13 @@
   "slug": "appaday-209-bjcp-style-finder",
   "glyph": "search-check",
   "color": "#289664"
+ },
+ {
+  "num": "210",
+  "cat": "E",
+  "name": "Snow Day Odds",
+  "slug": "appaday-210-snow-day-odds",
+  "glyph": "thermometer-snowflake",
+  "color": "#1F7A8C"
  }
 ]
