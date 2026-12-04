@@ -1678,5 +1678,13 @@
   "slug": "appaday-210-snow-day-odds",
   "glyph": "thermometer-snowflake",
   "color": "#1F7A8C"
+ },
+ {
+  "num": "211",
+  "cat": "D",
+  "name": "Wrapped Anything",
+  "slug": "appaday-211-wrapped-anything",
+  "glyph": "gift",
+  "color": "#B8860B"
  }
 ]
