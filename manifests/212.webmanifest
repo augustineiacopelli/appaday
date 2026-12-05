@@ -1,0 +1,36 @@
+{
+ "name": "Gift Draw",
+ "short_name": "Gift Draw",
+ "id": "https://augustineiacopelli.github.io/appaday-212-gift-draw/",
+ "start_url": "https://augustineiacopelli.github.io/appaday-212-gift-draw/",
+ "scope": "https://augustineiacopelli.github.io/appaday-212-gift-draw/",
+ "display": "standalone",
+ "background_color": "#0F0E0C",
+ "theme_color": "#289664",
+ "icons": [
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/212.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/212.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/212.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/212.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

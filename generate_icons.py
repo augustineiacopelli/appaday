@@ -150,6 +150,7 @@ GLYPH_MAP = {
     "209": "search-check",
     "210": "thermometer-snowflake",
     "211": "gift",
+    "212": "gift",
 }
 PORTFOLIO_GLYPH = "shapes"
 
