@@ -152,6 +152,7 @@ GLYPH_MAP = {
     "211": "gift",
     "212": "gift",
     "213": "shirt",
+    "214": "sparkle",
 }
 PORTFOLIO_GLYPH = "shapes"
 

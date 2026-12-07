@@ -1702,5 +1702,13 @@
   "slug": "appaday-213-layer-up",
   "glyph": "shirt",
   "color": "#D14D72"
+ },
+ {
+  "num": "214",
+  "cat": "E",
+  "name": "Bethlehem Sky",
+  "slug": "appaday-214-bethlehem-sky",
+  "glyph": "sparkle",
+  "color": "#1F7A8C"
  }
 ]
