@@ -1710,5 +1710,13 @@
   "slug": "appaday-214-bethlehem-sky",
   "glyph": "sparkle",
   "color": "#1F7A8C"
+ },
+ {
+  "num": "215",
+  "cat": "H",
+  "name": "Winter Light",
+  "slug": "appaday-215-winter-light",
+  "glyph": "sun-snow",
+  "color": "#D14D72"
  }
 ]
