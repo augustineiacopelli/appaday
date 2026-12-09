@@ -1718,5 +1718,13 @@
   "slug": "appaday-215-winter-light",
   "glyph": "sun-snow",
   "color": "#D14D72"
+ },
+ {
+  "num": "216",
+  "cat": "S",
+  "name": "O Antiphons",
+  "slug": "appaday-216-o-antiphons",
+  "glyph": "music-2",
+  "color": "#6A4C93"
  }
 ]
