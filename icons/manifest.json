@@ -1726,5 +1726,13 @@
   "slug": "appaday-216-o-antiphons",
   "glyph": "music-2",
   "color": "#6A4C93"
+ },
+ {
+  "num": "217",
+  "cat": "P",
+  "name": "Closeout",
+  "slug": "appaday-217-closeout",
+  "glyph": "package-check",
+  "color": "#C8401A"
  }
 ]

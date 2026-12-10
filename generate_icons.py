@@ -155,6 +155,7 @@ GLYPH_MAP = {
     "214": "sparkle",
     "215": "sun-snow",
     "216": "music-2",
+    "217": "package-check",
 }
 PORTFOLIO_GLYPH = "shapes"
 
