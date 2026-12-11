@@ -1,0 +1,36 @@
+{
+ "name": "Wrap Right",
+ "short_name": "Wrap Right",
+ "id": "https://augustineiacopelli.github.io/appaday-218-wrap-right/",
+ "start_url": "https://augustineiacopelli.github.io/appaday-218-wrap-right/",
+ "scope": "https://augustineiacopelli.github.io/appaday-218-wrap-right/",
+ "display": "standalone",
+ "background_color": "#0F0E0C",
+ "theme_color": "#289664",
+ "icons": [
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/218.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/218.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/218.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/218.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

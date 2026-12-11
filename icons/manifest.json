@@ -1734,5 +1734,13 @@
   "slug": "appaday-217-closeout",
   "glyph": "package-check",
   "color": "#C8401A"
+ },
+ {
+  "num": "218",
+  "cat": "U",
+  "name": "Wrap Right",
+  "slug": "appaday-218-wrap-right",
+  "glyph": "ruler",
+  "color": "#289664"
  }
 ]
