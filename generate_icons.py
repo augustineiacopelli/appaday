@@ -159,6 +159,7 @@ GLYPH_MAP = {
     "218": "ruler",
     "219": "car-front",
     "220": "drum",
+    "221": "baby",
 }
 PORTFOLIO_GLYPH = "shapes"
 
