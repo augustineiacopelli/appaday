@@ -1774,5 +1774,13 @@
   "slug": "appaday-222-naughty-list-lanes",
   "glyph": "bowling",
   "color": "#276EB7"
+ },
+ {
+  "num": "223",
+  "cat": "S",
+  "name": "Twelve Days Companion",
+  "slug": "appaday-223-twelve-days",
+  "glyph": "candy-cane",
+  "color": "#6A4C93"
  }
 ]
