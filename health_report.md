@@ -1,4 +1,4 @@
-1 of 223 AppADay apps failed the weekly health check.
+1 of 224 AppADay apps failed the weekly health check.
 
-**223 Twelve Days Companion** https://augustineiacopelli.github.io/appaday-223-twelve-days/
+**224 Severe Weather Spotter Quiz** https://augustineiacopelli.github.io/appaday-224-spotter-quiz/
   - app page returned 404

@@ -162,7 +162,7 @@ GLYPH_MAP = {
     "221": "baby",
     "222": "bowling",
     "223": "candy-cane",
-    "225": "tornado",
+    "224": "tornado",
 }
 PORTFOLIO_GLYPH = "shapes"
 
