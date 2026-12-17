@@ -1782,5 +1782,13 @@
   "slug": "appaday-223-twelve-days",
   "glyph": "candy-cane",
   "color": "#6A4C93"
+ },
+ {
+  "num": "225",
+  "cat": "E",
+  "name": "Severe Weather Spotter Quiz",
+  "slug": "appaday-225-spotter-quiz",
+  "glyph": "tornado",
+  "color": "#1F7A8C"
  }
 ]
