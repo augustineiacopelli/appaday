@@ -33,6 +33,7 @@ ICON_BASE = "https://augustineiacopelli.github.io/appaday/icons"
 # Anything longer than that needs a short form here.
 TITLE = {
     "222": "NaughtyLanes",
+    "225": "CopyMonkey",
     "183": "Intentions",
     "184": "SessionCoach",
     "186": "Home Assets",

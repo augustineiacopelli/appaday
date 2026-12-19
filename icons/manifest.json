@@ -1790,5 +1790,13 @@
   "slug": "appaday-224-spotter-quiz",
   "glyph": "tornado",
   "color": "#1F7A8C"
+ },
+ {
+  "num": "225",
+  "cat": "G",
+  "name": "Copy the Monkey",
+  "slug": "appaday-225-copy-the-monkey",
+  "glyph": "banana",
+  "color": "#276EB7"
  }
 ]

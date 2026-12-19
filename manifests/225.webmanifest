@@ -1,0 +1,36 @@
+{
+ "name": "Copy the Monkey",
+ "short_name": "CopyMonkey",
+ "id": "https://augustineiacopelli.github.io/appaday-225-copy-the-monkey/",
+ "start_url": "https://augustineiacopelli.github.io/appaday-225-copy-the-monkey/",
+ "scope": "https://augustineiacopelli.github.io/appaday-225-copy-the-monkey/",
+ "display": "standalone",
+ "background_color": "#0F0E0C",
+ "theme_color": "#276EB7",
+ "icons": [
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/225.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/225.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/225.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/225.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
