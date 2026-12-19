@@ -34,6 +34,7 @@ ICON_BASE = "https://augustineiacopelli.github.io/appaday/icons"
 TITLE = {
     "222": "NaughtyLanes",
     "225": "CopyMonkey",
+    "226": "If I'm Out",
     "183": "Intentions",
     "184": "SessionCoach",
     "186": "Home Assets",
