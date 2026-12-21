@@ -165,6 +165,7 @@ GLYPH_MAP = {
     "224": "tornado",
     "225": "banana",
     "226": "life-buoy",
+    "227": "tree-pine",
 }
 PORTFOLIO_GLYPH = "shapes"
 

@@ -1806,5 +1806,13 @@
   "slug": "appaday-226-if-im-out",
   "glyph": "life-buoy",
   "color": "#C8401A"
+ },
+ {
+  "num": "227",
+  "cat": "G",
+  "name": "Starlight Hunt",
+  "slug": "appaday-227-starlight-hunt",
+  "glyph": "tree-pine",
+  "color": "#276EB7"
  }
 ]
