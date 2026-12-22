@@ -1814,5 +1814,13 @@
   "slug": "appaday-227-starlight-hunt",
   "glyph": "tree-pine",
   "color": "#276EB7"
+ },
+ {
+  "num": "228",
+  "cat": "P",
+  "name": "Some Assembly Required",
+  "slug": "appaday-228-some-assembly-required",
+  "glyph": "toy-brick",
+  "color": "#C8401A"
  }
 ]

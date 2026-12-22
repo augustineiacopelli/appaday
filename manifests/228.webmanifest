@@ -1,0 +1,36 @@
+{
+ "name": "Some Assembly Required",
+ "short_name": "Assembly",
+ "id": "https://augustineiacopelli.github.io/appaday-228-some-assembly-required/",
+ "start_url": "https://augustineiacopelli.github.io/appaday-228-some-assembly-required/",
+ "scope": "https://augustineiacopelli.github.io/appaday-228-some-assembly-required/",
+ "display": "standalone",
+ "background_color": "#0F0E0C",
+ "theme_color": "#C8401A",
+ "icons": [
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/228.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/192/228.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/228.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "https://augustineiacopelli.github.io/appaday/icons/512/228.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
