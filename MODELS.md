@@ -91,6 +91,12 @@ python3 apply_models.py --root DIR --write     patch in place
 
 Saga Studio (150) keeps its Claude call in core/kit.js, which `vendor.js` cuts from Day 146, so it was moved the same day by running `node vendor.js` against the retrofitted Day 146 and adding the two head tags. The Kit family (146 to 149) shares its model code through KIT:CORE, which 147 to 149 copy byte for byte from 146 at build time. Change it in 146 first, then rebuild the others. Their `build.js` head templates now carry the full tag block, including `models.js`, so a rebuild no longer drops the icon, Save to Phone, and key ring tags.
 
+## Holding back a new model
+
+When a new model needs app changes first, name it under `hold` in `config.json`, for example `"hold": { "sonnet": "claude-sonnet-5-6" }`. The weekly check then prints a note instead of failing for that one model. It fails again when a still newer model ships in that tier, or when the API stops offering the model in use. Remove the entry when the tier moves.
+
+Sonnet 5.6 is on hold since December 21, 2026. It rejects every way of turning thinking off (`between_tools` and `disabled` both return a 400), and most Sonnet apps have a small `max_tokens` that only works with thinking off. Before moving, give those apps low effort and a larger `max_tokens`, and fix the ones that always send a thinking field (145, 146 to 150, 153, 155).
+
 ## Knowing when a new model ships
 
 The weekly health check asks Anthropic's Models API which models exist and fails when `config.json` is not on the newest model of each tier, or names a model the API no longer offers. The report in the Weekly health check failures issue lists the proposed `config.json` models and labels, ready to copy. It never changes anything itself, because a new model can need request changes (as `thinking` did in October 2026), so test one AI app per changed tier before pushing.

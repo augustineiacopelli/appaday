@@ -36,9 +36,9 @@
   var TIERS = ['haiku', 'sonnet', 'opus', 'fable'];
 
   var EMBED = {
-    lastUpdated: '2026-11-09',
-    models: { haiku: 'claude-haiku-5-5', sonnet: 'claude-sonnet-5-5', opus: 'claude-opus-5-5', fable: 'claude-fable-5-2' },
-    labels: { haiku: 'Haiku 5.5', sonnet: 'Sonnet 5.5', opus: 'Opus 5.5', fable: 'Fable 5.2' }
+    lastUpdated: '2026-12-21',
+    models: { haiku: 'claude-haiku-5-5', sonnet: 'claude-sonnet-5-5', opus: 'claude-opus-5-6', fable: 'claude-fable-5-2' },
+    labels: { haiku: 'Haiku 5.5', sonnet: 'Sonnet 5.5', opus: 'Opus 5.6', fable: 'Fable 5.2' }
   };
 
   function valid(c) {
@@ -94,7 +94,7 @@
 
   // The lowest thinking setting each model accepts. Thinking tokens count against max_tokens,
   // so a request that leaves thinking on can spend its whole budget before writing any text.
-  // A model missing here gets no thinking field (Opus 5.5 always thinks; models before
+  // A model missing here gets no thinking field (Opus 5.5 and 5.6 always think; models before
   // Sonnet 5 never did by default). Update this table whenever a tier moves to a new model.
   var LEAN = {
     'claude-sonnet-5-5': 'between_tools',

@@ -226,9 +226,13 @@ def latest_model_problems():
     offered = set(DATE_SUFFIX.sub("", m.get("id", "")) for m in models)
     best = newest_by_tier(models)
     probs, new_models, new_labels = [], dict(cfg.get("models", {})), dict(cfg.get("labels", {}))
+    hold = cfg.get("hold", {})  # tier -> a newer model reviewed and deliberately not adopted yet (MODELS.md)
     for t in TIERS:
         have = DATE_SUFFIX.sub("", cfg.get("models", {}).get(t, ""))
-        if t in best and best[t]["id"] != have:
+        newer = t in best and best[t]["id"] != have
+        if newer and have in offered and hold.get(t) == best[t]["id"]:
+            print("Model currency: %s stays on %s; %s is on hold in config.json." % (t, have, best[t]["id"]))
+        elif newer:
             probs.append("newer %s model available: config.json has %s, the newest is %s (%s)"
                          % (t, have or "nothing", best[t]["id"], best[t]["label"]))
             new_models[t], new_labels[t] = best[t]["id"], best[t]["label"]
