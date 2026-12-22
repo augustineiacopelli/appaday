@@ -1822,5 +1822,13 @@
   "slug": "appaday-228-some-assembly-required",
   "glyph": "toy-brick",
   "color": "#C8401A"
+ },
+ {
+  "num": "229",
+  "cat": "G",
+  "name": "Peppermint Getaway",
+  "slug": "appaday-229-peppermint-getaway",
+  "glyph": "candy",
+  "color": "#276EB7"
  }
 ]
