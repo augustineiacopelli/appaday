@@ -168,6 +168,7 @@ GLYPH_MAP = {
     "227": "tree-pine",
     "228": "toy-brick",
     "229": "candy",
+    "230": "scan-search",
 }
 PORTFOLIO_GLYPH = "shapes"
 

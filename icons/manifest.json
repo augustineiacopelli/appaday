@@ -1830,5 +1830,13 @@
   "slug": "appaday-229-peppermint-getaway",
   "glyph": "candy",
   "color": "#276EB7"
+ },
+ {
+  "num": "230",
+  "cat": "U",
+  "name": "Car Scout",
+  "slug": "appaday-230-car-scout",
+  "glyph": "scan-search",
+  "color": "#289664"
  }
 ]
