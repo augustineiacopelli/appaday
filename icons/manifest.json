@@ -1838,5 +1838,13 @@
   "slug": "appaday-230-car-scout",
   "glyph": "scan-search",
   "color": "#289664"
+ },
+ {
+  "num": "231",
+  "cat": "D",
+  "name": "Faith Lineage",
+  "slug": "appaday-231-faith-lineage",
+  "glyph": "waypoints",
+  "color": "#B8860B"
  }
 ]

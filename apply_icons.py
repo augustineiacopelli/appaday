@@ -32,6 +32,7 @@ ICON_BASE = "https://augustineiacopelli.github.io/appaday/icons"
 # apple-mobile-web-app-title truncates around 12 characters on the home screen.
 # Anything longer than that needs a short form here.
 TITLE = {
+    "231": "Lineage",
     "222": "NaughtyLanes",
     "225": "CopyMonkey",
     "226": "If I'm Out",

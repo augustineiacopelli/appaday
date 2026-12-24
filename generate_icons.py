@@ -169,6 +169,7 @@ GLYPH_MAP = {
     "228": "toy-brick",
     "229": "candy",
     "230": "scan-search",
+    "231": "waypoints",
 }
 PORTFOLIO_GLYPH = "shapes"
 

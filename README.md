@@ -10,14 +10,14 @@ Every app is a single self-contained file of vanilla HTML, CSS, and JavaScript w
 
 ## The count
 
-**All 230 shipped apps, numbered 001 through 230.** Building since May 2026.
+**All 231 shipped apps, numbered 001 through 231.** Building since May 2026.
 
-Of the 230, seventy-four are AI-powered. App 200, Query Desk, is the latest milestone: it assembles the six daily builds of Days 194 to 199 into one data workstation in a single browser tab, where you load CSV files into a real SQLite database, find how the tables connect, ask in plain English or write SQL, chart the results, and export a finished report that prints to PDF, with the forty exercise SQL course built in. App 150, Saga Studio, was the milestone before it, joining the four Saga forges of Days 146 to 149 into one studio that took a classic RPG from its Charter to a game that plays on its own. The nine categories are spread as follows.
+Of the 231, seventy-four are AI-powered. App 200, Query Desk, is the latest milestone: it assembles the six daily builds of Days 194 to 199 into one data workstation in a single browser tab, where you load CSV files into a real SQLite database, find how the tables connect, ask in plain English or write SQL, chart the results, and export a finished report that prints to PDF, with the forty exercise SQL course built in. App 150, Saga Studio, was the milestone before it, joining the four Saga forges of Days 146 to 149 into one studio that took a classic RPG from its Charter to a game that plays on its own. The nine categories are spread as follows.
 
 | Category | Code | Shipped |
 | --- | --- | --- |
 | Creative | C | 24 |
-| Data | D | 20 |
+| Data | D | 21 |
 | Educational | E | 23 |
 | Games | G | 27 |
 | Health | H | 21 |
