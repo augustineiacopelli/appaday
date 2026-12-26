@@ -170,6 +170,7 @@ GLYPH_MAP = {
     "229": "candy",
     "230": "scan-search",
     "231": "waypoints",
+    "232": "thermometer-sun",
 }
 PORTFOLIO_GLYPH = "shapes"
 
