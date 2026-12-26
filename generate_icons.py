@@ -171,6 +171,7 @@ GLYPH_MAP = {
     "230": "scan-search",
     "231": "waypoints",
     "232": "thermometer-sun",
+    "233": "engine",
 }
 PORTFOLIO_GLYPH = "shapes"
 
