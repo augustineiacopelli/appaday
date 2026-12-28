@@ -1862,5 +1862,13 @@
   "slug": "appaday-233-check-engine",
   "glyph": "engine",
   "color": "#289664"
+ },
+ {
+  "num": "234",
+  "cat": "U",
+  "name": "Storehouse",
+  "slug": "appaday-234-storehouse",
+  "glyph": "warehouse",
+  "color": "#289664"
  }
 ]
