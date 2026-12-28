@@ -173,6 +173,7 @@ GLYPH_MAP = {
     "232": "thermometer-sun",
     "233": "engine",
     "234": "warehouse",
+    "235": "clock-arrow-down",
 }
 PORTFOLIO_GLYPH = "shapes"
 

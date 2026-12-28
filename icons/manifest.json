@@ -1870,5 +1870,13 @@
   "slug": "appaday-234-storehouse",
   "glyph": "warehouse",
   "color": "#289664"
+ },
+ {
+  "num": "235",
+  "cat": "I",
+  "name": "The Slow Clock",
+  "slug": "appaday-235-slow-clock",
+  "glyph": "clock-arrow-down",
+  "color": "#5B4BC4"
  }
 ]
