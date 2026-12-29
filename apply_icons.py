@@ -102,6 +102,7 @@ TITLE = {
     "207": "Dew Pace",
     "209": "Style Finder",
     "235": "Slow Clock",
+    "236": "Total Loss",
 }
 
 ANCHOR = re.compile(r"<meta[^>]*name=[\"']viewport[\"'][^>]*>", re.I)

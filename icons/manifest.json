@@ -1878,5 +1878,13 @@
   "slug": "appaday-235-slow-clock",
   "glyph": "clock-arrow-down",
   "color": "#5B4BC4"
+ },
+ {
+  "num": "236",
+  "cat": "U",
+  "name": "Total Loss Check",
+  "slug": "appaday-236-total-loss-check",
+  "glyph": "badge-dollar-sign",
+  "color": "#289664"
  }
 ]

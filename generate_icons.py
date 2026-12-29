@@ -174,6 +174,7 @@ GLYPH_MAP = {
     "233": "engine",
     "234": "warehouse",
     "235": "clock-arrow-down",
+    "236": "badge-dollar-sign",
 }
 PORTFOLIO_GLYPH = "shapes"
 
