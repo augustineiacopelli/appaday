@@ -1886,5 +1886,13 @@
   "slug": "appaday-236-total-loss-check",
   "glyph": "badge-dollar-sign",
   "color": "#289664"
+ },
+ {
+  "num": "237",
+  "cat": "G",
+  "name": "Warden Quest",
+  "slug": "appaday-237-warden-quest",
+  "glyph": "shield-half",
+  "color": "#276EB7"
  }
 ]
