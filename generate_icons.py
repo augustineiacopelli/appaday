@@ -176,6 +176,7 @@ GLYPH_MAP = {
     "235": "clock-arrow-down",
     "236": "badge-dollar-sign",
     "237": "shield-half",
+    "238": "chart-candlestick",
 }
 PORTFOLIO_GLYPH = "shapes"
 

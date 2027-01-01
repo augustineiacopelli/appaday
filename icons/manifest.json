@@ -1894,5 +1894,13 @@
   "slug": "appaday-237-warden-quest",
   "glyph": "shield-half",
   "color": "#276EB7"
+ },
+ {
+  "num": "238",
+  "cat": "D",
+  "name": "StockSight",
+  "slug": "appaday-238-stocksight",
+  "glyph": "chart-candlestick",
+  "color": "#B8860B"
  }
 ]
